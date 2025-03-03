@@ -1,0 +1,131 @@
+body {
+    background-image: linear-gradient(to bottom right, #B0A6B7, #875163);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    text-align: center;
+}
+
+h2 {
+    font-size: 50px;
+    color: #2d0640;
+}
+
+.shadow {
+    box-shadow: 5px 5px 5px black;
+}
+
+/* general classes */
+.text-section {
+    padding: 20px;
+    margin: 10px;
+    background-color: #d9d0c3;
+    border-radius: 25px;
+}
+
+/* sections */
+#about {
+    padding: 50px;
+    text-align: center;
+}
+#name {
+    margin: 20px;
+    font-size: 100px;
+    color: #d9d0c3;
+    -webkit-text-stroke-width: 5px; 
+    -webkit-text-stroke-color: #2d0640; 
+    text-shadow: 5px 5px 6px #2d0640;
+}
+#about .text-section {
+    margin: 64px 50px;
+    color: #2d0640; 
+}
+#about > div {
+    align-items: center; 
+    display: flex; 
+}
+#about img {
+    border: 5px solid #d9d0c3;
+    border-radius: 10px;
+    border-width: 14px
+}
+
+#music-embed {
+    background-color: #d9d0c3;
+    padding: 0 40px 40px 40px;
+    margin-bottom: 60px;
+}
+#embed {
+    text-align: center;
+    flex-grow: 1;
+}
+#music-embed h3 {
+    font-size: 30px;
+    color: #7a1747;
+    text-decoration: underline;
+}
+
+#favorites {
+    margin: 40px 0;
+}
+#favorites h3 {
+    padding: 10px;
+    color: white;
+    background-color: #2d0640;
+}
+
+#life {
+    margin-bottom: 50px;
+    padding: 20px 20px;
+    background-color: #dbcad1;
+}
+#life div {
+    text-align: center;
+}
+#life h2 {
+    text-shadow: 2px 2px 4px white;
+}
+#life p {
+    margin: 5px;
+    padding: 2px 12px;
+    font-size: smaller;
+    align-items: center;
+}
+
+#facts h3 {
+    color: #7a1747;
+}
+
+#socials {
+    text-align: center;
+    margin-bottom: 80px;;
+}
+
+/* CARDS */
+.card {
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    margin: 8px;
+    background-color: #dbcad1;
+    padding: 20px;
+    width: 200px;
+    border-radius: 15px;
+}
+
+/* FLEX BOX */
+.flex-box {
+    display: flex;
+    padding: 10px;
+    flex-direction: row;
+    justify-content: space-around;
+}
+#life .flex-box div {
+    flex-basis: 100%;
+}
+
+#socials .card:hover {
+    background-color: #7a1747;
+}
+
